@@ -1,0 +1,9 @@
+# Welcome!
+
+The **ADB GUI ToolKit** is a graphical frontend for the [Android SDK Platform Tools](https://developer.android.com/studio/releases/platform-tools).
+
+In this guide, you will find answers to questions about using the ADB GUI ToolKit.
+
+## Documentation for the **ADB GUI ToolKit** includes:
+- User guide
+- Version history
