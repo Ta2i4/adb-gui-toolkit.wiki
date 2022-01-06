@@ -6,5 +6,5 @@
 - Settings
 
 ### See also:
-- [start](Home)ADB GUI Toolkit User Manual Start Page
+- [start](ADB GUI Toolkit user guide start page)
 - Application version history
