@@ -6,4 +6,4 @@ In this guide, you will find answers to questions about using the ADB GUI ToolKi
 
 ## Documentation for the **ADB GUI ToolKit** includes:
 - [User guide](Using-the-ADB-GUI-Toolkit-Application)
-- [Version history](Version-history-of-the-ADB-GUI-Toolkit)Version history
+- [Version history](Version-history-of-the-ADB-GUI-Toolkit)
