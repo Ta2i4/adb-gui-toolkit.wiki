@@ -1,5 +1,11 @@
 # Version history
 
+## Build 1.1.2.109-beta (2022/01/06)
+- Translated to English (no more Russian)
+- SDK Platform Tools updated to 31.0.3
+- Compiled in Embarcadero 10.4 (Sydney)
+- Project moved to GitHub
+
 ## Build 1.1.1.107-beta (2019/10/09)
 - For the option "Logging level" added the value "Maximum"
 
