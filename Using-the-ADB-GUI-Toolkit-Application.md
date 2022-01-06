@@ -6,4 +6,4 @@
 
 ## See also:
 - [ADB GUI Toolkit user guide start page](Home)
-- Application version history
+- [Version history](Version-history-of-the-ADB-GUI-Toolkit)
