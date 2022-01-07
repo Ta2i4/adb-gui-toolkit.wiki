@@ -88,3 +88,6 @@ The video file name has the following format:
 `[test_start_date]_[test_start_time]`
 
 The length of one video file depends on the value of the corresponding option set in the application settings.
+
+# See also:
+- [Version history](Version-history-of-the-ADB-GUI-Toolkit)
