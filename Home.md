@@ -45,7 +45,7 @@ The ADB GUI ToolKit application has two tabs: ["Monkey stress test"](#monkey-str
 The "Monkey stress test" tab contains the following interface elements:
 - [List of connected devices](#list-of-connected-devices)
 - ["Random actions" mode](#random-actions-mode)
-- "Selected app" mode
+- ["Selected app" mode](#selected-app-mode)
 
 ![](img/img_005.jpg)
 
@@ -92,11 +92,11 @@ The length of one video file depends on the value of the corresponding option se
 ### Selected app mode
 
 The "Selected app" mode contains the following functionality:
-- "Load applications list" button
-- "Please, select the application" drop-down list
-- "Run the test" button
-- "Stop the test" button
-- "Enable screen recording" option
+- ["Load applications list" button](#load-applications-list-button)
+- ["Please, select the application" drop-down list](#select-the-application-drop-down-list)
+- ["Run the test" button](#run-test-button-1)
+- ["Stop the test" button](#stop-test-button-1)
+- ["Enable screen recording" option](#enable-screen-recording-option-1)
 
 ![](img/img_009.jpg)
 
@@ -112,7 +112,7 @@ From this list, you need to select the application for which you will stress tes
 
 #### Run test button
 
-Clicking the Run Test button launches stress testing for a selected application using the Monkey functional stress testing tool. On all USB devices connected in debugging mode and authorized devices, random user actions are reproduced in a previously selected separate application, without the direct participation of the user himself.
+Clicking the "Run the test" button launches stress testing for a selected application using the Monkey functional stress testing tool. On all USB devices connected in debugging mode and authorized devices, random user actions are reproduced in a previously selected separate application, without the direct participation of the user himself.
 
 The results of this testing are automatically written to the "logs" subdirectory. The log file name has the following format:
 `[Device_name]_[Application_name]_[test_start_date]_[test_start_time].txt`
