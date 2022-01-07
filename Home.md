@@ -89,5 +89,49 @@ The video file name has the following format:
 
 The length of one video file depends on the value of the corresponding option set in the application settings.
 
+### Selected app mode
+
+The "Selected app" mode contains the following functionality:
+- "Load applications list" button
+- "Please, select the application" drop-down list
+- "Run the test" button
+- "Stop the test" button
+- "Enable screen recording" option
+
+![](img/img_009.jpg)
+
+#### Load applications list button
+
+When you click on the "Load applications list" button, the application requests a list of installed applications from each USB connected and authorized device in debugging mode. After that, the application compares the lists of applications on devices and excludes from the general list those applications that are not installed simultaneously on all connected devices. The result is displayed in the "Please, select the application" drop-down list.
+
+#### Select the application drop-down list
+
+From this list, you need to select the application for which you will stress test using the Monkey functional stress testing tool.
+
+![](img/img_010.jpg)
+
+#### Run test button
+
+Clicking the Run Test button launches stress testing for a selected application using the Monkey functional stress testing tool. On all USB devices connected in debugging mode and authorized devices, random user actions are reproduced in a previously selected separate application, without the direct participation of the user himself.
+
+The results of this testing are automatically written to the "logs" subdirectory. The log file name has the following format:
+`[Device_name]_[Application_name]_[test_start_date]_[test_start_time].txt`
+
+![](img/img_011.jpg)
+
+#### Stop test button
+
+When you click on the "Stop the test" button, the previously started testing process is stopped.
+
+#### Enable screen recording option
+
+If the "Enable screen recording" option is enabled, the test video is automatically recorded. Video files are saved on the device in the following directory:
+`/sdcard/Movies/`
+
+The video file name has the following format:
+`[application_name]_[test_start_date]_[test_start_time]`
+
+The length of one video file depends on the value of the corresponding option set in the application settings.
+
 # See also:
 - [Version history](Version-history-of-the-ADB-GUI-Toolkit)
