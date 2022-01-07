@@ -44,7 +44,7 @@ The ADB GUI ToolKit application has two tabs: ["Monkey stress test"](#monkey-str
 
 The "Monkey stress test" tab contains the following interface elements:
 - [List of connected devices](#list-of-connected-devices)
-- "Random actions" mode
+- ["Random actions" mode](#random-actions-mode)
 - "Selected app" mode
 
 ![](img/img_005.jpg)
@@ -57,7 +57,7 @@ The interface element "List of connected devices" consists of two sub-elements:
 
 ![](img/img_006.jpg)
 
-### "Random actions" mode
+### Random actions mode
 
 The "Random actions" mode contains the following functionality:
 - "Run the test" button
@@ -65,6 +65,15 @@ The "Random actions" mode contains the following functionality:
 - "Enable screen recording" option
 
 ![](img/img_007.jpg)
+
+#### Run the test button
+
+Clicking the "Run the test" button launches stress testing using the Monkey functional stress testing tool. On all USB devices connected in debugging mode and authorized devices, random user actions are reproduced, without the direct participation of the user.
+
+The results of this testing are automatically written to the "logs" subdirectory. The log file name has the following format:
+`[device_name]_[test_start_date]_[test_start_time].txt`
+
+![](img/img_008.jpg)
 
 # See also:
 - [Version history](Version-history-of-the-ADB-GUI-Toolkit)
