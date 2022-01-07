@@ -9,7 +9,7 @@ In this guide, you will find answers to questions about using the ADB GUI ToolKi
 ## Contents
 - [Application launch](#application-launch)
 - [Connecting mobile devices](#connecting-mobile-devices)
-- Monkey stress test
+- [Monkey stress test](#monkey-stress-test)
 - Settings
 
 ## Application launch
@@ -38,7 +38,7 @@ In the menu for developers, activate the item "USB debugging".
 
 Monkey is a functional stress testing tool for Android devices and Android applications by automatically replaying random user actions without direct user input.
 
-The ADB GUI ToolKit application has two tabs: "Monkey Stress Test" and "Settings".
+The ADB GUI ToolKit application has two tabs: "Monkey stress test" and "Settings".
 
 ### The Monkey Stress Test tab contains the following interface elements:
 - List of connected devices
