@@ -49,11 +49,22 @@ The "Monkey stress test" tab contains the following interface elements:
 
 ![](img/img_005.jpg)
 
-#### List of connected devices
+### List of connected devices
 
 The interface element "List of connected devices" consists of two sub-elements:
 - List of devices that are currently connected to the PC in USB debugging mode and are authorized.
 - The button "Update list of devices", when pressed, the list of connected devices is refreshed.
+
+![](img/img_006.jpg)
+
+### "Random actions" mode
+
+The "Random actions" mode contains the following functionality:
+- "Run the test" button
+- "Stop the test" button
+- "Enable screen recording" option
+
+![](img/img_007.jpg)
 
 # See also:
 - [Version history](Version-history-of-the-ADB-GUI-Toolkit)
