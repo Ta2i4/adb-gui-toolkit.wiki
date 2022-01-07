@@ -12,7 +12,7 @@ In this guide, you will find answers to questions about using the ADB GUI ToolKi
 - Monkey stress test
 - Settings
 
-# Application launch
+## Application launch
 
 To launch the ADB GUI Toolkit application, run the "adbgtk.exe" file from the application directory.
 
