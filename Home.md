@@ -6,7 +6,7 @@ In this guide, you will find answers to questions about using the ADB GUI ToolKi
 
 # Using the ADB GUI Toolkit Application
 
-## This section includes the following information:
+## Contents
 - [Application launch](#application-launch)
 - Connecting mobile devices
 - Monkey stress test
