@@ -10,7 +10,7 @@ In this guide, you will find answers to questions about using the ADB GUI ToolKi
 - [Application launch](#application-launch)
 - [Connecting mobile devices](#connecting-mobile-devices)
 - [Monkey stress test](#monkey-stress-test)
-- Settings
+- [Settings](#settings)
 
 ## Application launch
 
@@ -38,7 +38,7 @@ In the menu for developers, activate the item "USB debugging".
 
 Monkey is a functional stress testing tool for Android devices and Android applications by automatically replaying random user actions without direct user input.
 
-The ADB GUI ToolKit application has two tabs: ["Monkey stress test"](#monkey-stress-test-tab) and "Settings".
+The ADB GUI ToolKit application has two tabs: ["Monkey stress test"](#monkey-stress-test-tab) and ["Settings"](#settings).
 
 ### Monkey stress test tab
 
@@ -87,7 +87,7 @@ If the "Enable screen recording" option is enabled, the test video is automatica
 The video file name has the following format:
 `[test_start_date]_[test_start_time]`
 
-The length of one video file depends on the value of the corresponding option set in the application settings.
+The length of one video file depends on the value of the corresponding option set in the [application settings](#settings).
 
 ### Selected app mode
 
@@ -131,23 +131,23 @@ If the "Enable screen recording" option is enabled, the test video is automatica
 The video file name has the following format:
 `[application_name]_[test_start_date]_[test_start_time]`
 
-The length of one video file depends on the value of the corresponding option set in the application settings.
+The length of one video file depends on the value of the corresponding option set in the [application settings](#settings).
 
 ## Settings
 
 The "Settings" tab contains the following interface elements:
-- Monkey stress test
-- ADB settings
+- [Monkey stress test](#monkey-stress-test-1)
+- [ADB settings](#adb-settings)
 
 ![](img/img_012.jpg)
 
 ### Monkey stress test
 
 The ADB GUI ToolKit provides the following options for customizing the Monkey functional stress testing tool:
-- Count of operations per iteration
-- Video file length
-- Application filter
-- Logging level
+- [Count of operations per iteration](#count-of-operations-per-iteration)
+- [Video file length](#video-file-length)
+- [Application filter](#application-filter)
+- [Logging level](#logging-level)
 
 ![](img/img_013.jpg)
 
@@ -165,7 +165,7 @@ Video recording of testing from the device screen is carried out automatically. 
 
 #### Application filter
 
-Using the "Load applications list" button, you can get a list of applications installed on the device. Using the "Apps filter" option, you can filter the specified list as follows:
+Using the ["Load applications list" button](#load-applications-list-button), you can get a list of applications installed on the device. Using the "Apps filter" option, you can filter the specified list as follows:
 - **All apps**. Lists all applications installed on the device. This filter value is used by default.
 - **Only enabled apps**. Lists only enabled applications.
 - **Only system apps**. Lists only system applications that were preinstalled on the device by the manufacturer.
