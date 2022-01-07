@@ -8,7 +8,7 @@ In this guide, you will find answers to questions about using the ADB GUI ToolKi
 
 ## Contents
 - [Application launch](#application-launch)
-- Connecting mobile devices
+- [Connecting mobile devices](#connecting-mobile-devices)
 - Monkey stress test
 - Settings
 
