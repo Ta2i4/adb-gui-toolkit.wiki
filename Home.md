@@ -40,7 +40,8 @@ Monkey is a functional stress testing tool for Android devices and Android appli
 
 The ADB GUI ToolKit application has two tabs: "Monkey stress test" and "Settings".
 
-### The Monkey Stress Test tab contains the following interface elements:
+### "Monkey stress test" tab
+The "Monkey stress test" tab contains the following interface elements:
 - List of connected devices
 - "Random actions" mode
 - "Selected app" mode
