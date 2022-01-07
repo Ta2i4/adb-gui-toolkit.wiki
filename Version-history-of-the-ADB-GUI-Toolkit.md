@@ -5,6 +5,7 @@
 - SDK Platform Tools updated to 31.0.3
 - Compiled in Embarcadero 10.4 (Sydney)
 - Project moved to GitHub
+- Github wiki instead of help file with .chm extension
 
 ## Build 1.1.1.107-beta (2019/10/09)
 - For the option "Logging level" added the value "Maximum"
