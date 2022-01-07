@@ -43,13 +43,13 @@ The ADB GUI ToolKit application has two tabs: ["Monkey stress test"](#monkey-str
 ### Monkey stress test tab
 
 The "Monkey stress test" tab contains the following interface elements:
-- List of connected devices
+- [List of connected devices](#list-of-connected-devices)
 - "Random actions" mode
 - "Selected app" mode
 
 ![](img/img_005.jpg)
 
-## List of connected devices
+#### List of connected devices
 
 The interface element "List of connected devices" consists of two sub-elements:
 - List of devices that are currently connected to the PC in USB debugging mode and are authorized.
