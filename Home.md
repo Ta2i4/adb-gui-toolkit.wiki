@@ -62,7 +62,7 @@ The interface element "List of connected devices" consists of two sub-elements:
 The "Random actions" mode contains the following functionality:
 - ["Run the test" button](#run-the-test-button)
 - ["Stop the test" button](#stop-test-button)
-- "Enable screen recording" option
+- ["Enable screen recording" option](i#enable-screen-recording-option)
 
 ![](img/img_007.jpg)
 
