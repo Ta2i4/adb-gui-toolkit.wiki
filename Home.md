@@ -133,5 +133,58 @@ The video file name has the following format:
 
 The length of one video file depends on the value of the corresponding option set in the application settings.
 
+## Settings
+
+The "Settings" tab contains the following interface elements:
+- Monkey stress test
+- ADB settings
+
+![](img/img_012.jpg)
+
+### Monkey stress test
+
+The ADB GUI ToolKit provides the following options for customizing the Monkey functional stress testing tool:
+- Count of operations per iteration
+- Video file length
+- Application filter
+- Logging level
+
+![](img/img_013.jpg)
+
+#### Count of operations per iteration
+
+The application cyclically sends a command to the connected device to perform a predetermined number of actions, but waits for the specified number of actions to complete before sending a new command. Using the "Count of operations per iteration" option, you can change the number of actions performed on the connected device per iteration. The default is 1000 actions.
+
+![](img/img_014.jpg)
+
+#### Video file length
+
+Video recording of testing from the device screen is carried out automatically. At the same time, the size of the video file is limited. After the set time has elapsed, the video recording process is restarted, but this time into a new file. The default is 180 seconds (which is also the maximum value).
+
+![](img/img_018.jpg)
+
+#### Application filter
+
+Using the "Load applications list" button, you can get a list of applications installed on the device. Using the "Apps filter" option, you can filter the specified list as follows:
+- **All apps**. Lists all applications installed on the device. This filter value is used by default.
+- **Only enabled apps**. Lists only enabled applications.
+- **Only system apps**. Lists only system applications that were preinstalled on the device by the manufacturer.
+- **Only third-party apps**. Lists only system applications that were independently installed on the device by the user.
+- **Only disabled apps**. Lists only disabled applications.
+
+![](img/img_015.jpg)
+
+#### Logging level
+
+Using the "Logging level" option, you can select one of four levels of logging: default, advanced, detailed and maximal. These four levels differ in the amount of information recorded in functional stress testing logs using Monkey. By default, the default logging level is used.
+
+![](img/img_016.jpg)
+
+### ADB settings
+
+The "ADB Settings" interface element contains the "Kill ADB server when this application closing" option. If this option is enabled, then the ADB GUI ToolKit application, when closed by the user, sends the ADB application a command to shut down the ADB server. This option is disabled by default.
+
+![](img/img_017.jpg)
+
 # See also:
 - [Version history](Version-history-of-the-ADB-GUI-Toolkit)
