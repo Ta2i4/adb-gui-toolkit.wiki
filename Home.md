@@ -60,13 +60,13 @@ The interface element "List of connected devices" consists of two sub-elements:
 ### Random actions mode
 
 The "Random actions" mode contains the following functionality:
-- "Run the test" button
+- ["Run the test" button](#run-the-test-button)
 - "Stop the test" button
 - "Enable screen recording" option
 
 ![](img/img_007.jpg)
 
-#### Run the test button
+#### Run test button
 
 Clicking the "Run the test" button launches stress testing using the Monkey functional stress testing tool. On all USB devices connected in debugging mode and authorized devices, random user actions are reproduced, without the direct participation of the user.
 
@@ -74,6 +74,20 @@ The results of this testing are automatically written to the "logs" subdirectory
 `[device_name]_[test_start_date]_[test_start_time].txt`
 
 ![](img/img_008.jpg)
+
+#### Stop test button
+
+When you click on the "Stop the test" button, the previously started testing process is stopped.
+
+#### Enable screen recording option
+
+If the "Enable screen recording" option is enabled, the test video is automatically recorded. Video files are saved on the device in the following directory:
+`/sdcard/Movies/`
+
+The video file name has the following format:
+`[test_start_date]_[test_start_time]`
+
+The length of one video file depends on the value of the corresponding option set in the application settings.
 
 # See also:
 - [Version history](Version-history-of-the-ADB-GUI-Toolkit)
