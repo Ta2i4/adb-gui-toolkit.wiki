@@ -28,7 +28,7 @@
 - Saving logs for Monkey stress test
 - Saving settings to file
 
-## 2019/09/19
+## Initialize (2019/09/19)
 - Initialize development
 
 # See also:
