@@ -25,7 +25,7 @@
 ## Build 1.0.0.64-beta (2019/09/15)
 - First stable version
 - Parallel running of test on all connected devices
-- Loading of installed applications from connected devices
+- Loading the list of installed apps from connected devices
 - Saving logs for Monkey stress test
 - Saving settings to file
 
