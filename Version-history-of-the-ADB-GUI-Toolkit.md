@@ -1,5 +1,8 @@
 # Version history
 
+## Build 1.2.0.119-beta (2022/09/26)
+- Now you can save the apps list to file (new tab "ADB Tools")
+
 ## Build 1.1.3.110-beta (2022/09/26)
 - "Kill ADB when this application closing" option set to enabled by default
 - SDK Platform Tools updated to 33.0.3
