@@ -1,6 +1,7 @@
 # Version history
 
 ## Build 1.1.3.110-beta (2022/09/26)
+- "Kill ADB when this application closing" option set to enabled by default
 - SDK Platform Tools updated to 33.0.3
 - Compiled in Embarcadero Delphi 10.4.2 (Sydney)
 
