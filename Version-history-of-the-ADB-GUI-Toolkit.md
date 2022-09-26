@@ -6,7 +6,7 @@
 - Compiled in Embarcadero Delphi 10.4.2 (Sydney)
 
 ## Build 1.1.2.109-beta (2022/01/06)
-- Translated to English (no more Russian)
+- Translated to English
 - SDK Platform Tools updated to 31.0.3
 - Compiled in Embarcadero Delphi 10.4 (Sydney)
 - Project moved to GitHub
